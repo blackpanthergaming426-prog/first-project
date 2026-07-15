@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    nav{
+        display: flex;
+        background-color: aliceblue;
+    }
+    nav div{
+        width: 20%;
+    }
+    .toggle
+    {
+        display: none ;
+    }
+    #i2
+    {
+        display: none;
+    }
+</style>
+</head>
+<body onresize="change()">
+    <nav id="i1">
+         <div><a href="#">home</a></div>
+         <div><a href="#">home</a></div>
+         <div><a href="#">home</a></div>         
+         <div><a href="#">home</a></div>
+         
+    </nav>
+
+    <div class="toggle" onclick="show()">T</div>
+    <script>
+        // let value = true;
+    function change()
+        {
+            let widt= window.innerWidth;
+            if(widt<600)
+        {
+            // value=true
+            document.getElementById('i1').style="display:none"
+            document.getElementsByClassName('toggle')[0].style="display:block"
+        }
+        else{
+            document.getElementById('i1').style="display:block;display:flex"
+            document.getElementsByClassName('toggle')[0].style="display:none"            
+        }
+        }
+
+        function show()
+        {
+            if(document.getElementById('i1').style.display!="block"){
+             document.getElementById('i1').style="display:block;"   
+            }
+            else{
+             document.getElementById('i1').style="display:none;"   
+
+            }
+            // if(value==true){
+            //     document.getElementById('i1').style="display:block;"
+            //     value=false
+            // }
+            // else{
+            //     document.getElementById('i1').style="display:none;"
+            //     value=true
+            // }
+            
+        }
+    </script>
+</body>
+</html>

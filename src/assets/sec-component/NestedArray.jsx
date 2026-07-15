@@ -1,0 +1,111 @@
+import Student from "./Student";
+
+
+export default function NestedArray() {
+    console.log('helo');
+    
+    const college=[
+        {
+            name:"hayat",
+            website:"hayat.com",
+            email:"hayat@gmail.com",
+            student:[
+                {
+                    name:"waqar",
+                    age:18,
+                    email:"waqar@gmail.com"
+                },
+                {
+                    name:"Arsh",
+                    age:18,
+                    email:"Arsh@gmail.com"
+                },
+                {
+                    name:"zohaib",
+                    age:18,
+                    email:"zohaib@gmail.com"
+                }
+            ]
+        },
+        {
+            name:"memon-anjuman",
+            website:"memon-anjuman.com",
+            email:"memon-anjuman@gmail.com",
+             student:[
+                {
+                    name:"waqar",
+                    age:18,
+                    email:"waqar@gmail.com"
+                },
+                {
+                    name:"Arsh",
+                    age:18,
+                    email:"Arsh@gmail.com"
+                },
+                {
+                    name:"zohaib",
+                    age:18,
+                    email:"zohaib@gmail.com"
+                }
+            ]
+        },
+        {
+            name:"navel-rai",
+            website:"navel-rai.com",
+            email:"navel-rai@gmail.com",
+             student:[
+                {
+                    name:"waqar",
+                    age:18,
+                    email:"waqar@gmail.com"
+                },
+                {
+                    name:"Arsh",
+                    age:18,
+                    email:"Arsh@gmail.com"
+                },
+                {
+                    name:"zohaib",
+                    age:18,
+                    email:"zohaib@gmail.com"
+                }
+            ]
+        },
+        {
+            name:"fg",
+            website:"fg.com",
+            email:"fg@gmail.com",
+             student:[
+                {
+                    name:"waqar",
+                    age:18,
+                    email:"waqar@gmail.com"
+                },
+                {
+                    name:"Arsh",
+                    age:18,
+                    email:"Arsh@gmail.com"
+                },
+                {
+                    name:"zohaib",
+                    age:18,
+                    email:"zohaib@gmail.com"
+                }
+            ]
+        }
+    ]
+    return (
+                college.map((item)=>(
+        <div>
+
+            <h1>{item.name}</h1>
+            <ul>
+                <li>{item.website}</li>
+                <li>{item.email}</li>
+            </ul>
+            <Student mystudent={item.student} />
+    </div>
+        ))
+    
+  )
+}
